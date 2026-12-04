@@ -4,7 +4,7 @@ import pandas as pd
 # Page Configuration
 st.set_page_config(page_title="NIST CSF 2.0 Assessment Tool", layout="wide")
 
-st.title("☄️ LOLUTD NIST CSF 2.0 Risk Dashboard")
+st.title("Studetn Org NIST CSF 2.0 Risk Dashboard")
 st.subheader("Interactive Governance, Risk & Remediation Simulator")
 
 # 1. File Uploader or Default Load
